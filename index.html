@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love 💙</title>
+    <link rel="stylesheet" href="love.css">
+    <link rel="stylesheet" href="steps.css">
+</head>
+<body>
+    <header>
+        <h1>💙 یه سورپرایز مخصوص تو!</h1>
+        <p>یه سفر کوچولو به دنیای عشق ما...</p>
+        <p>فقط کافیه چندتا سؤال جواب بدی ✨</p>
+    </header>
+
+    <main>
+        <div class="step">
+        <section>
+            <h2 id="formTitle">اول خودتو معرفی کن 😍</h2>
+            <form id="loveForm">
+                <label for="partnerName">اسمت چیه؟</label>
+                <input type="text" id="partnerName" placeholder="اسم قشنگت..." required>
+                <br><br>
+                <label for="myName">اسم کسی که این سورپرایز رو ساخته؟</label>
+                <input type="text" id="myName" placeholder="حدست چیه؟">
+                <br><br>
+                <label for="birthDay">روز تولدت چندمه؟ 🎂</label>
+                <select id="birthDay" required><option value="">انتخاب کن</option><option value="1">۱</option><option value="2">۲</option><option value="3">۳</option><option value="4">۴</option><option value="5">۵</option><option value="6">۶</option><option value="7">۷</option><option value="8">۸</option><option value="9">۹</option><option value="10">۱۰</option><option value="11">۱۱</option><option value="12">۱۲</option><option value="13">۱۳</option><option value="14">۱۴</option><option value="15">۱۵</option><option value="16">۱۶</option><option value="17">۱۷</option><option value="18">۱۸</option><option value="19">۱۹</option><option value="20">۲۰</option><option value="21">۲۱</option><option value="22">۲۲</option><option value="23">۲۳</option><option value="24">۲۴</option><option value="25">۲۵</option><option value="26">۲۶</option><option value="27">۲۷</option><option value="28">۲۸</option><option value="29">۲۹</option><option value="30">۳۰</option><option value="31">۳۱</option></select>
+                <br><br>
+                <label for="birthMonth">ماه تولدت؟</label>
+                <select id="birthMonth" required><option value="">انتخاب کن</option><option>فروردین</option><option>اردیبهشت</option><option>خرداد</option><option>تیر</option><option>مرداد</option><option>شهریور</option><option>مهر</option><option>آبان</option><option>آذر</option><option>دی</option><option>بهمن</option><option>اسفند</option></select>
+                <br><br>
+                <label for="birthYear">سال تولدت؟</label>
+                <select id="birthYear" required><option value="">انتخاب کن</option><option value="1370">۱۳۷۰</option><option value="1371">۱۳۷۱</option><option value="1372">۱۳۷۲</option><option value="1373">۱۳۷۳</option><option value="1374">۱۳۷۴</option><option value="1375">۱۳۷۵</option><option value="1376">۱۳۷۶</option><option value="1377">۱۳۷۷</option><option value="1378">۱۳۷۸</option><option value="1379">۱۳۷۹</option><option value="1380">۱۳۸۰</option><option value="1381">۱۳۸۱</option><option value="1382">۱۳۸۲</option><option value="1383">۱۳۸۳</option><option value="1384">۱۳۸۴</option><option value="1385">۱۳۸۵</option><option value="1386">۱۳۸۶</option><option value="1387">۱۳۸۷</option><option value="1388">۱۳۸۸</option><option value="1389">۱۳۸۹</option><option value="1390">۱۳۹۰</option></select>
+                <br><br>
+                <label for="favoriteColor">رنگ مورد علاقه‌ات؟</label>
+                <input type="text" id="favoriteColor" placeholder="مثلاً آبی 💙">
+                <br><br>
+                <label for="firstMeeting">اولین بار کی همدیگه رو دیدیم؟</label>
+                <input type="text" id="firstMeeting" placeholder="هرچی یادت میاد...">
+                <br><br>
+                <label for="loveLevel">از ۱ تا ۱۰ چقدر منو دوست داری؟ 🥹</label>
+                <input type="range" id="loveLevel" min="1" max="10" value="10">
+                <br><br>
+                <label for="message">یه چیزی که همیشه می‌خواستی بهم بگی؟</label>
+                <textarea id="message" placeholder="اینجا برام بنویس..."></textarea>
+                <br><br>
+                <p>جواب‌هات آخرِ کار برای سازنده‌ی سورپرایز فرستاده می‌شه 💌</p><br>
+                <button type="submit">شروع سورپرایز 💙</button>
+            </form>
+            <div id="loveResult" hidden></div>
+            <button type="button" class="next" id="next1" hidden>مرحله بعد 💙</button>
+        </section>
+
+        </div>
+
+        <div class="step" hidden>
+        <section id="loveCounter">
+            <h2>💙 داستان قشنگ ما</h2>
+            <p class="counter-subtitle">از روزی که قصه ما شروع شد...</p>
+            <div class="love-heart">💙</div>
+            <div class="counter-grid">
+                <div class="counter-box"><span id="days">0</span><small>روز</small></div>
+                <div class="counter-box"><span id="hours">0</span><small>ساعت</small></div>
+                <div class="counter-box"><span id="minutes">0</span><small>دقیقه</small></div>
+                <div class="counter-box"><span id="seconds">0</span><small>ثانیه</small></div>
+            </div>
+            <p class="counter-footer">هر ثانیه کنار تو، یه خاطره قشنگه 🥹</p>
+            <button type="button" class="next">بریم بازی 🎮</button>
+        </section>
+        </div>
+
+        <div class="step" hidden>
+        <section>
+            <h2>۱۰ تا قلب بگیر تا قفل نامه باز بشه 🔐</h2>
+            <p class="center">امتیاز: <span id="score">0</span> از 10</p>
+            <div id="arena"><button type="button" id="target">💙</button></div>
+            <button type="button" class="next" id="next3" hidden>قفل باز شد! 🔓</button>
+        </section>
+        </div>
+
+        <div class="step" hidden>
+        <section class="center">
+            <h2>یه نامه داری 💌</h2>
+            <button type="button" id="envelope" aria-label="باز کردن نامه">💌</button>
+            <p id="letter"></p>
+            <button type="button" class="next" id="next4" hidden>یه سؤال مونده...</button>
+        </section>
+        </div>
+
+        <div class="step" hidden>
+        <section class="center">
+            <h2 id="question">همیشه کنارم می‌مونی؟ 🥹</h2>
+            <div id="answers">
+                <button type="button" id="yes">آره 💙</button>
+                <button type="button" id="no">نه 🙈</button>
+            </div>
+            <audio id="voice" controls preload="auto" hidden>
+                <source src="voice.mp3" type="audio/mpeg">
+                <source src="voice.m4a" type="audio/mp4">
+                <source src="voice.ogg" type="audio/ogg">
+            </audio>
+            <p id="voiceError"></p>
+            <p id="status"></p>
+        </section>
+        </div>
+    </main>
+
+    <footer><p>Made with 💙 and lots of love</p></footer>
+    <script src="love.js"></script>
+    <script src="steps.js"></script>
+</body>
+</html>
